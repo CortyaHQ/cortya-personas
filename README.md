@@ -12,7 +12,7 @@ cortya persona add security-engineer
 cortya quorum claude,openai --persona claude=cto --persona openai=security-engineer
 ```
 
-You can also set `ensemble.personas` (for example `["claude=cto", "openai=security-engineer"]`) so the roles apply every time. Each role has a small local notes file you write yourself (`cortya persona note cto "we ship Rust only"`); the notes are added to what that role is given, and they stay on your computer.
+You can also set `ensemble.personas` (for example `["claude=cto", "openai=security-engineer"]`) so the roles apply every time. Every role has 30 traits (humor, honesty, skepticism, risk tolerance, decisiveness, verbosity and so on, each 1 to 10). They are what makes one role different from another. You can change any of them for yourself (`cortya persona tune cto "Risk Tolerance" 3`; the role file is not touched) and you can add notes (`cortya persona note cto "we ship Rust only"`). Your trait changes and notes are added to what that role is given, and they stay on your computer.
 
 ## What is here
 
@@ -46,10 +46,13 @@ tags: <up to 8 lowercase words, comma separated>
 ## How it works
 ## What it will not do
 ## Voice
+## Traits
 ## In an Ensemble
 ```
 
-Rules, all checked by Cortya before anything is installed: at most 8 KiB; plain text and simple markdown only; no HTML tags, backticks, links, control characters or images; the five headings in this order; the file is named `<id>.md`; the id and version match `index.json`. Roles are guidance about perspective. They must not give instructions to the reader's tools, claim real credentials, or claim anything is verified.
+`## Traits` is one intro line and then exactly these 30 lines, in this order, each written `- Name: N - what it means for this role` (N from 1 to 10, the words at most 90 characters): Humor, Wittiness, Honesty, Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism, Industriousness, Methodicalness, Resilience, Optimism, Compassion, Adaptable, Assertive, Charismatic, Courageous, Dependable, Empathetic, Intellectual, Proactive, Sociable, Verbosity, Formality, Directness, Pragmatism, Skepticism, Patience, Risk Tolerance, Decisiveness.
+
+Rules, all checked by Cortya before anything is installed: at most 8 KiB; plain text and simple markdown only; no HTML tags, backticks, links, control characters or images; the six headings in this order; the file is named `<id>.md`; the id and version match `index.json`. Roles are guidance about perspective. They must not give instructions to the reader's tools, claim real credentials, or claim anything is verified.
 
 ## Adding or changing a role
 
