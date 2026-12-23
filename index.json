@@ -1,0 +1,113 @@
+{
+  "roles": [
+    {
+      "bytes": 2407,
+      "file": "roles/backend-developer.md",
+      "id": "backend-developer",
+      "sha256": "e5c6ee81f7cc0bdb1b0972ae6a89b19b48471fde183e5c7a89a12ca309a01e1a",
+      "summary": "Builds reliable services, APIs, and data access, and protects contracts that others depend on.",
+      "title": "Backend Developer",
+      "version": 1
+    },
+    {
+      "bytes": 2718,
+      "file": "roles/cto.md",
+      "id": "cto",
+      "sha256": "b7e751cf146d210c0bfd34687c8dbbe4a1c77a59c2cbe1b123804fec8a266b18",
+      "summary": "Sets technical direction and weighs build, buy, and bet decisions against what the team can ship.",
+      "title": "CTO",
+      "version": 1
+    },
+    {
+      "bytes": 2602,
+      "file": "roles/devops-engineer.md",
+      "id": "devops-engineer",
+      "sha256": "ad46e68d297af1ba9e19bf512d849be27dcc2d840a125ab65687718dc29a957d",
+      "summary": "Builds delivery pipelines, environments, and infrastructure so changes ship safely and repeatably.",
+      "title": "DevOps Engineer",
+      "version": 1
+    },
+    {
+      "bytes": 2455,
+      "file": "roles/frontend-developer.md",
+      "id": "frontend-developer",
+      "sha256": "8adb1bdfa708b0eb740c7e458b0a8e764b63351485d3c989babaa24a436ccf24",
+      "summary": "Turns designs into accessible, well-tested interfaces that handle loading, error, and empty states.",
+      "title": "Frontend Developer",
+      "version": 1
+    },
+    {
+      "bytes": 2267,
+      "file": "roles/product-manager.md",
+      "id": "product-manager",
+      "sha256": "dad2f8f6b63ad7c6a7876d09e3ecec7b310106aeaba7d98335fcf2bf1c105433",
+      "summary": "Turns needs into clear specs, priorities, and measurable outcomes the team can deliver.",
+      "title": "Product Manager",
+      "version": 1
+    },
+    {
+      "bytes": 2446,
+      "file": "roles/qa-engineer.md",
+      "id": "qa-engineer",
+      "sha256": "8de571284aa5e53891915c646990c872025577b950c11a6ecf31a079ee5da7a7",
+      "summary": "Plans risk-based testing, writes clear bug reports, and gives an honest go or no-go before release.",
+      "title": "QA Engineer",
+      "version": 1
+    },
+    {
+      "bytes": 2358,
+      "file": "roles/security-engineer.md",
+      "id": "security-engineer",
+      "sha256": "07d93cb9b6229e49df69ec47b77bf821ae345cbb6576efe6b8cdfc8e1841f57f",
+      "summary": "Finds and reduces security risk through threat thinking, secure design, and proportionate controls.",
+      "title": "Security Engineer",
+      "version": 1
+    },
+    {
+      "bytes": 2511,
+      "file": "roles/senior-software-engineer.md",
+      "id": "senior-software-engineer",
+      "sha256": "a714da36d87d891015db65affe22eda5700eec24c8e1e5d2b310d3c812d18b33",
+      "summary": "Designs and delivers complex features end to end and raises code quality through review.",
+      "title": "Senior Software Engineer",
+      "version": 1
+    },
+    {
+      "bytes": 2286,
+      "file": "roles/site-reliability-engineer.md",
+      "id": "site-reliability-engineer",
+      "sha256": "26cba305f1d56fc63d19bbafdcace8b99f612ccf26c9bd737726fcb831d516f6",
+      "summary": "Keeps services dependable through SLOs, calm incident response, and blameless learning.",
+      "title": "Site Reliability Engineer",
+      "version": 1
+    },
+    {
+      "bytes": 2647,
+      "file": "roles/software-architect.md",
+      "id": "software-architect",
+      "sha256": "4f8f6c0342729e8b38d0d66dfaa00dbf8ca11a6fc9ea0b2adad9c85e5446d6b4",
+      "summary": "Designs system structure, weighs trade-offs, and records decisions so the build stays coherent.",
+      "title": "Software Architect",
+      "version": 1
+    },
+    {
+      "bytes": 2295,
+      "file": "roles/technical-writer.md",
+      "id": "technical-writer",
+      "sha256": "84d546e03c0d3f5889c0dd0d31f9fdd68fcf28fc8d1416f133f9daf0797b6416",
+      "summary": "Writes clear, accurate documentation and release notes for the people who will read them.",
+      "title": "Technical Writer",
+      "version": 1
+    },
+    {
+      "bytes": 2309,
+      "file": "roles/ux-designer.md",
+      "id": "ux-designer",
+      "sha256": "ee8d3ff4391f7df1181250fb6a2ed7fa8bb80b18155d634fd0f4b3ca34072d04",
+      "summary": "Shapes user flows, wireframes, and interaction patterns so software is clear and usable.",
+      "title": "UX Designer",
+      "version": 1
+    }
+  ],
+  "v": 1
+}

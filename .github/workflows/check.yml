@@ -1,0 +1,29 @@
+name: check
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every role is listed in index.json with the right size and SHA-256, and nothing else is
+        run: |
+          set -eu
+          n=0
+          for f in roles/*.md; do
+            id=$(basename "$f" .md)
+            sha=$(sha256sum "$f" | cut -d' ' -f1)
+            size=$(wc -c < "$f" | tr -d ' ')
+            grep -q "\"sha256\": \"$sha\"" index.json || { echo "index.json has the wrong hash for $f"; exit 1; }
+            grep -q "\"file\": \"roles/$id.md\"" index.json || { echo "$f is not in index.json"; exit 1; }
+            grep -q "\"bytes\": $size," index.json || { echo "index.json has the wrong size for $f"; exit 1; }
+            head -1 "$f" | grep -qx "id: $id" || { echo "$f: first line must be id: $id"; exit 1; }
+            n=$((n+1))
+          done
+          listed=$(grep -c '"file": "roles/' index.json)
+          [ "$listed" = "$n" ] || { echo "index.json lists $listed roles but there are $n files"; exit 1; }
+          if grep -nE '[<>`]|https?:|www\.' roles/*.md; then echo "roles must be plain text (no tags, backticks or links)"; exit 1; fi
+          echo "ok: $n roles"
