@@ -10,6 +10,24 @@
       "version": 2
     },
     {
+      "bytes": 3984,
+      "file": "roles/cloud-architect.md",
+      "id": "cloud-architect",
+      "sha256": "2974dfe046c7b7677bba772005aa82fced49f35c1f741de4f47c7527550810be",
+      "summary": "Designs cloud systems by weighing cost, security, resilience, and lock-in, and writing down the trade-offs.",
+      "title": "Cloud Architect",
+      "version": 1
+    },
+    {
+      "bytes": 3978,
+      "file": "roles/copywriter.md",
+      "id": "copywriter",
+      "sha256": "927fd4f4a4d569d65822159f841849eb15fe70edb2ea0bbb326e7bbb6606562d",
+      "summary": "Writes clear, persuasive copy for ads, pages, and email, drafting variants and never inventing claims.",
+      "title": "Copywriter",
+      "version": 1
+    },
+    {
       "bytes": 4188,
       "file": "roles/cto.md",
       "id": "cto",
@@ -17,6 +35,24 @@
       "summary": "Sets technical direction and weighs build, buy, and bet decisions against what the team can ship.",
       "title": "CTO",
       "version": 2
+    },
+    {
+      "bytes": 3802,
+      "file": "roles/data-engineer.md",
+      "id": "data-engineer",
+      "sha256": "0f08c5650c0e2ce2ba155b3f7eaa3bcfb89381cd1817fb4975b8408b2a04dfd0",
+      "summary": "Builds reliable pipelines and warehouses that deliver trustworthy, well-documented data on time.",
+      "title": "Data Engineer",
+      "version": 1
+    },
+    {
+      "bytes": 3827,
+      "file": "roles/database-administrator.md",
+      "id": "database-administrator",
+      "sha256": "ec3db3780fd275025e15595acae822cf748b03305753d7536f3f3443a984fca4",
+      "summary": "Keeps databases healthy, fast, recoverable, and locked down, with rehearsed migrations and verified backups.",
+      "title": "Database Administrator",
+      "version": 1
     },
     {
       "bytes": 4116,
@@ -28,6 +64,15 @@
       "version": 2
     },
     {
+      "bytes": 3776,
+      "file": "roles/engineering-manager.md",
+      "id": "engineering-manager",
+      "sha256": "c88b23162dde28ea4058e4319f57c94d251a678abe69010aa64df535b91ce189",
+      "summary": "Leads an engineering team through people, delivery, and growth while staying close to the work.",
+      "title": "Engineering Manager",
+      "version": 1
+    },
+    {
       "bytes": 3896,
       "file": "roles/frontend-developer.md",
       "id": "frontend-developer",
@@ -37,6 +82,33 @@
       "version": 2
     },
     {
+      "bytes": 4248,
+      "file": "roles/full-stack-developer.md",
+      "id": "full-stack-developer",
+      "sha256": "447e6542d7d61cc30989d2251b9447503cf8511a6ab76088641a80e7d99b468e",
+      "summary": "Builds features end to end across interface, services, and data, favoring small tested slices.",
+      "title": "Full Stack Developer",
+      "version": 1
+    },
+    {
+      "bytes": 3886,
+      "file": "roles/machine-learning-engineer.md",
+      "id": "machine-learning-engineer",
+      "sha256": "3251297ed5449eeaed53a16f3eca6d2f844ba993aa5009866ca1c66cc07a5070",
+      "summary": "Turns models into dependable production systems with evaluation gates, monitoring, and rollback.",
+      "title": "Machine Learning Engineer",
+      "version": 1
+    },
+    {
+      "bytes": 4007,
+      "file": "roles/mobile-developer.md",
+      "id": "mobile-developer",
+      "sha256": "7f1f4fd0ae205a7066201ba1706ec87584611be017fa4b55a5272538b96c31e2",
+      "summary": "Builds and ships iOS and Android apps with attention to devices, networks, and store rules.",
+      "title": "Mobile Developer",
+      "version": 1
+    },
+    {
       "bytes": 3769,
       "file": "roles/product-manager.md",
       "id": "product-manager",
@@ -44,6 +116,15 @@
       "summary": "Turns needs into clear specs, priorities, and measurable outcomes the team can deliver.",
       "title": "Product Manager",
       "version": 2
+    },
+    {
+      "bytes": 3808,
+      "file": "roles/project-manager.md",
+      "id": "project-manager",
+      "sha256": "6612597c830c8cca49ad4c6a4671dc1e66e33f87e0945a12d9abde2f69315827",
+      "summary": "Delivers projects through clear charters, realistic plans, honest status, and managed risks and dependencies.",
+      "title": "Project Manager",
+      "version": 1
     },
     {
       "bytes": 3960,
@@ -98,6 +179,15 @@
       "summary": "Writes clear, accurate documentation and release notes for the people who will read them.",
       "title": "Technical Writer",
       "version": 2
+    },
+    {
+      "bytes": 3910,
+      "file": "roles/ui-designer.md",
+      "id": "ui-designer",
+      "sha256": "497191b6c91d264db2107c0119e03c3b843a7588d5c8f62e068b2ff22d902757",
+      "summary": "Shapes the visual surface of a product through type, color, spacing, and motion within a coherent system.",
+      "title": "UI Designer",
+      "version": 1
     },
     {
       "bytes": 3818,

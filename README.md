@@ -30,6 +30,16 @@ You can also set `ensemble.personas` (for example `["claude=cto", "openai=securi
 | Product Manager | `product-manager` |
 | UX Designer | `ux-designer` |
 | Technical Writer | `technical-writer` |
+| Full Stack Developer | `full-stack-developer` |
+| Mobile Developer | `mobile-developer` |
+| Data Engineer | `data-engineer` |
+| Machine Learning Engineer | `machine-learning-engineer` |
+| Cloud Architect | `cloud-architect` |
+| Database Administrator | `database-administrator` |
+| UI Designer | `ui-designer` |
+| Engineering Manager | `engineering-manager` |
+| Project Manager | `project-manager` |
+| Copywriter | `copywriter` |
 
 `index.json` lists every role with its size and SHA-256. Cortya refuses a role whose file does not match the index, and refuses any file that breaks the format rules below.
 
